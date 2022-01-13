@@ -1,4 +1,4 @@
-# Plans etc
+# Plans
 
 * [Project plan](https://github.com/mtijas/lopokulu/wiki/Project-plan)
 * [Testing plan](https://github.com/mtijas/lopokulu/wiki/Testing-Plan)
