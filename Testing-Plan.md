@@ -92,7 +92,9 @@ We much prefer “code as documentation” so instead of writing individual unit
 ## TC1.1: Refill data main success scenario
 
 **When to test**: at sprint end if work has been done to the fillup form.
+
 **Test equipment**: Apple iPhone 8 or iPhone SE 2, with Safari-based browser.
+
 **Procedure**: Complete UC1 Main success scenario.
 
 ### Acceptance criteria:
@@ -103,7 +105,9 @@ We much prefer “code as documentation” so instead of writing individual unit
 ## TC1.2: Refill data alternative path “one vehicle”
 
 **When to test**: at sprint end if work has been done to the fillup form.
+
 **Test equipment**: Apple iPhone 8 or iPhone SE 2, with Safari-based browser.
+
 **Procedure**: Complete UC1 alternative path “The driver has only one vehicle”.
 
 ### Acceptance criteria:
@@ -115,7 +119,9 @@ We much prefer “code as documentation” so instead of writing individual unit
 ## TC1.3: Refill data alternative path “partial fillup”
 
 **When to test**: at sprint end if work has been done to the fillup form.
+
 **Test equipment**: Apple iPhone 8 or iPhone SE 2, with Safari-based browser.
+
 **Procedure**: Complete UC1 alternative path “The tank was not filled-up completely”.
 
 ### Acceptance criteria:
@@ -127,7 +133,9 @@ We much prefer “code as documentation” so instead of writing individual unit
 ## TC2.1: Review fillups main success scenario
 
 **When to test**: at sprint end if work has been done to the fillup form.
+
 **Test equipment**: Microsoft Edge (Chromium-based version)
+
 **Procedure**: Complete UC2 Main success scenario.
 
 ### Acceptance criteria:
