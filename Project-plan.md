@@ -32,26 +32,23 @@ Project outcome:
 
 ## 2.1 Project Group
 
-|     |     |
-| --- | --- |
 | **Name** | **Contact information** |
-| Markus Ijäs | <redacted> |
-| Markus Murto | <redacted> |
-| Jani Lehtinen | <redacted> |
+| --- | --- |
+| Markus Ijäs | _redacted_ |
+| Markus Murto | _redacted_ |
+| Jani Lehtinen | _redacted_ |
 
 ## 2.2 Customer Information
 
-|     |     |
-| --- | --- |
 | **Name** | **Contact information** |
-| <redacted> | <redacted> |
+| --- | --- |
+| _redacted_ | _redacted_ |
 
 ## 2.3 Reviewer Information
 
-|     |     |
-| --- | --- |
 | **Name** | **Contact information** |
-| <redacted> | <redacted> |
+| --- | --- |
+| _redacted_ | _redacted_ |
 
 # Project Implementation Plan
 
@@ -67,9 +64,8 @@ The costs of this project are: The project group will use about 10 hours per wee
 
 ## 3.3 Resource plan
 
-|     |     |     |
-| --- | --- | --- |
 | Name | Hours/week | Notes |
+| --- | --- | --- |
 | Markus Ijäs | 10  |     |
 | Markus Murto | 10  |     |
 | Jani Lehtinen | 10  |     |
@@ -136,9 +132,8 @@ All code is peer reviewed once the code is merged from `development` branch to t
 
 ## 4.4 Project Risk Analysis
 
-|     |     |     |     |     |
-| --- | --- | --- | --- | --- |
 | **ID** | **Risk** | **Risk consequence** | **How to avoid** | **Plan B** |
+| --- | --- | --- | --- | --- |
 | 1   | The Django framework is unfamiliar to project members | Development slows down significantly | Learn Django from it’s manuals and documentation. Plan on using extra time to learn Django | Switch to an easier framework like Laravel. This requires changing development language from Python to PHP |
 | 2   | The React framework is unfamiliar to project members | Development slows down significantly | Learn React from it’s manuals and documentation. Plan on using extra time to learn React | Develop a plain HTML+CSS frontend without using JavaScript and RESTful API’s |
 | 3   | A member drops out | More work to remaining members | Communicating feelings between project members | Limit project scope accordingly |
