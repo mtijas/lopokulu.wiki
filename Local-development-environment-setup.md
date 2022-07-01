@@ -59,8 +59,10 @@ POSTGRES_HOST=postgres
 PGDATA=/var/lib/postgresql/data/pgdata
 SECRET_KEY='django-insecure-!0#jh@%9*oz=b1^&!3khm6-5g)x2o2g89xr#i5-f0!jns&xbma'
 ALLOWED_HOSTS=localhost,127.0.0.1
-AXES_ENABLED=True
+AXES_ENABLED=False
 ```
+
+_Please note that these values are not safe for production!_
 
 ## Launch the containers
 
