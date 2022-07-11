@@ -60,7 +60,13 @@ PGDATA=/var/lib/postgresql/data/pgdata
 SECRET_KEY='django-insecure-!0#jh@%9*oz=b1^&!3khm6-5g)x2o2g89xr#i5-f0!jns&xbma'
 ALLOWED_HOSTS=localhost,127.0.0.1
 AXES_ENABLED=False
+AXES_PROXY_COUNT=None
+AXES_PROXY_PREFER_X_FORWARDED_FOR=False
+AXES_COOLOFF_TIME=0.25
 ```
+
+Setting `AXES_PROXY_PREFER_X_FORWARDED_FOR` to `True` makes Axes fetch the client IP
+address from the `X-Forwarded-For` HTTP header. 
 
 _Please note that these values are not safe for production!_
 
